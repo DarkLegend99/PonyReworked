@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial Pony Reworked source"
+git branch -M main
+git remote add origin https://github.com/ТВОЙ_АККАУНТ/PonyReworked.git
+git push -u origin main
