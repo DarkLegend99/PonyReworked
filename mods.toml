@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT; see NOTICE.md for Mine Little Pony asset attribution"
+[[mods]]
+modId="ponyreworked"
+version="${file.jarVersion}"
+displayName="Pony Reworked"
+description="""Forge 1.20.1 race selection, stat progression and race abilities. Includes original Mine Little Pony assets; see NOTICE.md."""
+[[dependencies.ponyreworked]]
+modId="forge"
+mandatory=true
+versionRange="[47.2.0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.ponyreworked]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
